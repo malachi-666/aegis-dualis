@@ -1,0 +1,8 @@
+target_mac_ouis:
+  - "00:1A:2B"  # Placeholder OUI 1
+  - "B8:27:EB"  # Raspberry Pi Foundation (often used in DIY or edge devices)
+  - "DC:A6:32"  # Raspberry Pi Trading Ltd
+
+target_ssids:
+  - "ALPR_MAINT_5G"
+  - "FLOCK_DIAG_NET"
