@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aegis-dualis"
+version = "0.1.0"
+description = "Systemic RF Diagnostic and Infrastructure Mapping Suite"
+readme = "README.md"
+requires-python = ">=3.12"
+authors = [
+    {name = "Aegis-Dualis Authors"}
+]
+dependencies = [
+    "click",
+    "scapy",
+    "requests",
+    "folium",
+    "PyYAML"
+]
+
+[project.scripts]
+aegis = "aegis_dualis.cli:main"

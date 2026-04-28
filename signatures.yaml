@@ -1,0 +1,21 @@
+# Aegis-Dualis - Known Hardware Signatures for IoT Infrastructure Auditing
+
+# Organizationally Unique Identifiers (OUIs) assigned to tracking hardware manufacturers
+target_oui_prefixes:
+  - "00:25:96"  # Example: Generic Network Video Recorders
+  - "B8:27:EB"  # Example: Raspberry Pi Foundation (often used in DIY or generic ALPR nodes)
+  - "DC:A6:32"  # Example: Raspberry Pi Trading Ltd (newer ALPR nodes)
+  - "00:0C:29"  # Example: VMware (sometimes used for backend virtualization)
+  - "FC:C2:3D"  # Example: Common generic IoT sensors
+  - "48:5D:60"  # Example: Amazon Technologies Inc (often backhauls for IoT)
+  - "00:1A:11"  # Example: Google (sometimes used for mesh backhaul)
+
+# Known Service Set Identifiers (SSIDs) commonly broadcast by these systems (often for maintenance or pairing)
+audit_ssids:
+  - "Flock_Maintenance_Network"
+  - "ALPR-Setup-Node"
+  - "Camera-Diag-WIFI"
+  - "IoT-Node-Admin"
+  - "Traffic-Cam-Config"
+  - "V5_SYS_SETUP"
+  - "Genetec_Node"
