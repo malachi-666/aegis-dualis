@@ -59,7 +59,8 @@ class SignalValidator:
 
         try:
             logging.info(f"Stopping audit beacon (PID {self._process.pid})...")
-            self._process.send_signal(signal.SIGINT)
+            # We explicitly ignored SIGINT in the child, so we use SIGTERM for graceful shutdown
+            self._process.send_signal(signal.SIGTERM)
 
             # Wait for clean termination
             try:

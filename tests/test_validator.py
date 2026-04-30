@@ -56,7 +56,7 @@ def test_stop_audit_success(mock_popen):
 
     validator.stop_audit()
 
-    mock_process.send_signal.assert_called_once_with(signal.SIGINT)
+    mock_process.send_signal.assert_called_once_with(signal.SIGTERM)
     mock_process.wait.assert_called_once_with(timeout=5.0)
     assert validator._process is None
 
@@ -71,7 +71,7 @@ def test_stop_audit_timeout_kill(mock_popen, caplog):
 
     validator.stop_audit()
 
-    mock_process.send_signal.assert_called_once_with(signal.SIGINT)
+    mock_process.send_signal.assert_called_once_with(signal.SIGTERM)
     mock_process.kill.assert_called_once()
     assert mock_process.wait.call_count == 2
     assert "Forcing termination..." in caplog.text

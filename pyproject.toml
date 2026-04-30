@@ -16,7 +16,9 @@ dependencies = [
     "scapy",
     "requests",
     "folium",
-    "PyYAML"
+    "PyYAML",
+    "customtkinter",
+    "tkintermapview"
 ]
 
 [project.scripts]
